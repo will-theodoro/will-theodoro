@@ -1,16 +1,18 @@
 # Hi, I'm Will
 
-Software Engineer with 30 years of experience in Information Technology and systems development, holding a **B.Sc. in Mathematics** and currently pursuing a **B.Sc. in Physics**.
+Technical Leader, Software Developer, and System Architect with **30 years of experience** tackling hard engineering problems—and still enjoying getting my hands dirty in code. Holding a **B.Sc. in Math** and currently pursuing a **B.Sc. in Physics**.
 
-My technical and research focus sits at the intersection of **Computational Fluid Dynamics (CFD)**, **Scientific Machine Learning (SciML)**, and **high-performance numerical computing**—approaching turbulence modeling and partial differential equations from first principles.
+In the industry, I have led teams and architected high-availability, distributed, and performance-critical systems with success cases for major enterprise players such as **Santander, Telefônica, UOL, Petrobras, and ABN AMRO Bank**.
+
+My current research and technical focus bridges **enterprise systems engineering**, **Computational Fluid Dynamics (CFD)**, and **Scientific Machine Learning (SciML)**—approaching complex physical and mathematical problems from first principles.
 
 ---
 
-### Research & Engineering Focus
+### Research & Applied Math Focus
+- **Data-Driven Turbulence Modeling:** RANS closure modeling and Reynolds stress anisotropy ($b_{ij}$) prediction, investigating the evolution from low-cost, invariance-preserving architectures (e.g., TBNNs since Ling et al., 2016) to broader modern and physics-informed approaches.
 - **Physics-Informed Neural Networks (PINNs):** Solving incompressible Navier-Stokes equations using PyTorch and automatic differentiation.
-- **Tensor Basis Neural Networks Turbulence Modeling (TBNNs):** Tensor Basis Neural Networks for predicting Reynolds stress anisotropy ($b_{ij}$) in RANS closures, preserving Galilean and rotational invariance (Pope, 1975; Ling et al., 2016).
 - **Computational Fluid Dynamics:** Finite Volume Method, custom solvers, and OpenFOAM C++ internals.
-- **Mathematical Foundations:** Tensor calculus, differential geometry, realizability constraints, and numerical verification.
+- **Mathematics & Algorithms:** Discrete and continuous optimization, stochastic processes, statistics, numerical methods for nonlinear equations, time series, tensor calculus, differential geometry, graph theory, and computational complexity.
 
 ---
 
@@ -22,14 +24,17 @@ A PyTorch + CUDA laboratory for CFD experiments and PINNs (starting with the 2D 
 
 ---
 
-### Tech Stack
+### Specialties & Tech Stack
+
+**Core Specialties:** Software Development & Architecture (Cloud & On-Premises) • Performance Optimization • Distributed & High-Availability Systems • Systems Programming • Mobile Architecture • Scientific Computing
 
 | Domain | Tools & Languages |
 | :--- | :--- |
-| **Scientific Computing & ML** | Python, PyTorch (CUDA), NumPy, Matplotlib, SciPy |
+| **Scientific Computing & AI/ML** | Python, PyTorch (CUDA), NumPy, SciPy, Matplotlib, Apache Mahout |
 | **Systems & High-Performance** | C, C++, Rust, OpenFOAM |
-| **Data & Engineering** | PySpark, Databricks, Git, `uv`, Linux / Windows / macOS |
-| **Documentation** | LaTeX, KaTeX, Markdown, Node.js |
+| **Distributed, Cloud & Data** | Azure, AWS, Kubernetes, Apache Kafka, Apache Spark (PySpark), Databricks, Hadoop, Solr, Relational & NoSQL Databases |
+| **Mobile (Native)** | Android (Java, Kotlin), iOS (Objective-C, Swift) |
+| **Tooling & Documentation** | Git, `uv`, LaTeX, KaTeX, Markdown, Node.js |
 
 ---
 
