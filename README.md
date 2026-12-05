@@ -8,7 +8,7 @@ My technical and research focus sits at the intersection of **Computational Flui
 
 ### Research & Engineering Focus
 - **Physics-Informed Neural Networks (PINNs):** Solving incompressible Navier-Stokes equations using PyTorch and automatic differentiation.
-- **Data-Driven Turbulence Modeling (TBNNs):** Tensor Basis Neural Networks for predicting Reynolds stress anisotropy ($b_{ij}$) in RANS closures, preserving Galilean and rotational invariance (Pope, 1975; Ling et al., 2016).
+- **Tensor Basis Neural Networks Turbulence Modeling (TBNNs):** Tensor Basis Neural Networks for predicting Reynolds stress anisotropy ($b_{ij}$) in RANS closures, preserving Galilean and rotational invariance (Pope, 1975; Ling et al., 2016).
 - **Computational Fluid Dynamics:** Finite Volume Method, custom solvers, and OpenFOAM C++ internals.
 - **Mathematical Foundations:** Tensor calculus, differential geometry, realizability constraints, and numerical verification.
 
