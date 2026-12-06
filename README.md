@@ -2,7 +2,7 @@
 
 Technical Leader, Software Developer, and System Architect with **30 years of experience** tackling hard engineering problems—and still enjoying getting my hands dirty in code. Holding a **B.Sc. in Math** and currently pursuing a **B.Sc. in Physics**.
 
-In the industry, I have led teams and architected high-availability, distributed, and performance-critical systems with success cases for major enterprise players such as **Santander, Telefônica, UOL, Petrobras, and ABN AMRO Bank**.
+In the industry, I have led teams and architected high-availability, distributed, and performance-critical systems with success cases for good enterprise players.
 
 My current research and technical focus bridges **enterprise systems engineering**, **Computational Fluid Dynamics (CFD)**, and **Scientific Machine Learning (SciML)**—approaching complex physical and mathematical problems from first principles.
 
