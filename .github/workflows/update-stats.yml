@@ -21,7 +21,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=will-theodoro&show_icons=true&count_private=true&include_all_commits=true
+          options: username=will-theodoro&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&bg_color=0d1117&border_color=30363d&border_radius=8
           path: general_stats.svg
           token: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
@@ -29,7 +29,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=will-theodoro&layout=compact&count_private=true
+          options: username=will-theodoro&layout=compact&count_private=true&theme=github_dark&bg_color=0d1117&border_color=30363d&border_radius=8&hide=shell,dockerfile
           path: language_stats.svg
           token: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
