@@ -43,3 +43,6 @@ A PyTorch + CUDA laboratory for CFD experiments and PINNs (starting with the 2D 
 <!-- Adicione aqui seus links quando quiser: -->
 <!-- - **LinkedIn:** [linkedin.com/in/seu-perfil](https://linkedin.com/in/seu-perfil) -->
 <!-- - **Lattes / ORCID:** [seu-link](https://...) -->
+
+![GitHub Stats](./general_stats.svg)
+![Top Languages](./language_stats.svg)
