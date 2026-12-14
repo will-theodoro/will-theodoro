@@ -30,11 +30,9 @@ A PyTorch + CUDA laboratory for CFD experiments and PINNs (starting with the 2D 
 
 | Domain | Tools & Languages |
 | :--- | :--- |
-| **Scientific Computing & AI/ML** | Python, PyTorch (CUDA), NumPy, SciPy, Matplotlib, Apache Mahout |
-| **Systems & High-Performance** | C, C++, Rust, OpenFOAM |
-| **Distributed, Cloud & Data** | Azure, AWS, Kubernetes, Apache Kafka, Apache Spark (PySpark), Databricks, Hadoop, Solr, Relational & NoSQL Databases |
-| **Mobile (Native)** | Android (Java, Kotlin), iOS (Objective-C, Swift) |
-| **Tooling & Documentation** | Git, `uv`, LaTeX, KaTeX, Markdown, Node.js |
+| **Scientific Computing & AI/ML** | Python, PyTorch (CUDA), NumPy, SciPy |
+| **Systems, HPC & CFD** | C, C++, Rust, OpenFOAM, ParaView |
+| **Distributed, Cloud & Data** | Azure, AWS, Kubernetes, Apache Kafka, Apache Spark (PySpark), Databricks, Relational & NoSQL Databases |
 
 ---
 
